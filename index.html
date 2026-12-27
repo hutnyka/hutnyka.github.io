@@ -7,8 +7,8 @@
 <meta name="description" content="Практикум для батьків дітей від 9 місяців до 5–6 років з особливостями розвитку. Розвиток мовлення, гри і самостійності у щоденних рутинах за принципами ESDM.">
 <meta property="og:title" content="Практикум «Розвиток у кожному дні»">
 <meta property="og:description" content="Розвиток мовлення, гри і самостійності дитини у щоденних рутинах. Анастасія Гутник, ESDM.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1758874960573-75a9a6ad79b6?w=1400&q=80&auto=format&fit=crop">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%237fa6ea%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-size=%2228%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22700%22%3EAH%3C/text%3E%3C/svg%3E">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" type="image/png" href="img/ic-bunny.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -45,7 +45,7 @@ section{padding:72px 0}
 header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Montserrat,Arial,sans-serif;font-weight:700}
-.mono{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--lav));color:#fff;font-size:16px;letter-spacing:.5px}
+.brand .logo{width:44px;height:44px;display:block}
 nav.menu{display:flex;gap:22px}
 nav.menu a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
 nav.menu a:hover{color:var(--blue-dark)}
@@ -83,7 +83,7 @@ nav.menu a:hover{color:var(--blue-dark)}
 .learn{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;max-width:1040px;margin:0 auto}
 .learn .item{background:rgba(255,255,255,.75);border-radius:20px;padding:22px 20px;box-shadow:0 8px 24px rgba(40,50,110,.08)}
 @media(max-width:960px){.learn{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.learn{grid-template-columns:1fr}}
-.learn .ico{font-size:30px;line-height:1;margin-bottom:12px}
+.learn .ico{margin-bottom:12px}.learn .ico img{width:64px;height:64px;display:block}
 
 /* lists */
 .checks{list-style:none;padding:0;margin:0 0 1.2em}
@@ -107,7 +107,7 @@ nav.menu a:hover{color:var(--blue-dark)}
 /* format */
 .format{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
 .fmt{border:1px solid var(--line);border-radius:22px;padding:24px;background:#fff}
-.fmt .ico{width:48px;height:48px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+.fmt .ico{width:60px;height:60px;margin-bottom:14px}.fmt .ico img{width:60px;height:60px;display:block}
 .fmt h3{font-size:18px;margin-bottom:8px}
 .fmt p{margin:0;color:var(--muted);font-size:16px}
 .fmt.accent{background:linear-gradient(135deg,#eef3ff,#f3f0ff);border-color:transparent}
@@ -172,7 +172,7 @@ footer .copy{margin-top:34px;font-size:14px;opacity:.7}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="mono">АГ</span>hutnyk_psy</a>
+    <a class="brand" href="#top"><img class="logo" src="img/ic-bunny.png" alt="">hutnyk_psy</a>
     <nav class="menu">
       <a href="#for">Для кого</a>
       <a href="#program">Програма</a>
@@ -195,7 +195,7 @@ footer .copy{margin-top:34px;font-size:14px;opacity:.7}
         <a class="btn btn-orange" href="#plans">Обрати тариф</a>
         <p class="note">6 уроків · безстроковий доступ · від 950 грн</p>
       </div>
-      <div class="hero-img"><img src="https://images.unsplash.com/photo-1758874960573-75a9a6ad79b6?w=1400&q=80&auto=format&fit=crop" alt="Мама з донькою готують разом на кухні"></div>
+      <div class="hero-img"><img src="img/hero.jpg" alt="Мама з дітьми готують разом на кухні"></div>
     </div>
   </div>
 </section>
@@ -227,11 +227,11 @@ footer .copy{margin-top:34px;font-size:14px;opacity:.7}
     <h2>Чого ви навчитесь</h2>
     <p class="intro">Ви почнете дивитися на звичайний день трохи по-іншому. Замість «Нам потрібно помити руки» ви помітите: «Ось тут є чудовий момент для навчання».</p>
     <div class="learn">
-      <div class="item"><div class="ico">🔎</div>Помічати моменти, коли дитина найбільш залучена і готова до навчання</div>
-      <div class="item"><div class="ico">❤️</div>Робити рутину цікавою, коли дитина її не любить, без мультиків і постійних додаткових заохочень</div>
-      <div class="item"><div class="ico">💬</div>Додавати комунікацію: жести, звуки, слова, прохання</div>
-      <div class="item"><div class="ico">🧩</div>Вчити нових навичок з підказками і поступово зменшувати допомогу</div>
-      <div class="item"><div class="ico">🌱</div>Зберігати баланс, щоб навчання не забирало весь час</div>
+      <div class="item"><div class="ico"><img src="img/ic-smile.png" alt=""></div>Помічати моменти, коли дитина найбільш залучена і готова до навчання</div>
+      <div class="item"><div class="ico"><img src="img/ic-heart.png" alt=""></div>Робити рутину цікавою, коли дитина її не любить, без мультиків і постійних додаткових заохочень</div>
+      <div class="item"><div class="ico"><img src="img/ic-speech.png" alt=""></div>Додавати комунікацію: жести, звуки, слова, прохання</div>
+      <div class="item"><div class="ico"><img src="img/ic-star.png" alt=""></div>Вчити нових навичок з підказками і поступово зменшувати допомогу</div>
+      <div class="item"><div class="ico"><img src="img/ic-branch.png" alt=""></div>Зберігати баланс, щоб навчання не забирало весь час</div>
     </div>
   </div>
 </section>
@@ -255,7 +255,7 @@ footer .copy{margin-top:34px;font-size:14px;opacity:.7}
         <li>дитині більше 7 років (принципи можна адаптувати, але приклади розраховані на молодший вік)</li>
       </ul>
     </div>
-    <div class="photo hand"><img src="https://images.unsplash.com/photo-1769720205688-610f1194f4e5?w=1000&q=80&auto=format&fit=crop" alt=""></div>
+    <div class="photo hand"><img src="img/hand.jpg" alt=""></div>
   </div>
 </section>
 
@@ -277,12 +277,12 @@ footer .copy{margin-top:34px;font-size:14px;opacity:.7}
   <div class="wrap">
     <h2 class="center">Формат</h2>
     <div class="format">
-      <div class="fmt accent"><div class="ico">🎬</div><h3>6 уроків з короткими відео</h3><p>Практичні уроки по 10–20 хвилин: я пояснюю основні техніки й показую, як застосовувати їх у реальних ситуаціях.</p></div>
-      <div class="fmt"><div class="ico">🏡</div><h3>Приклади побутових рутин</h3><p>Їжа, гігієна, одягання, прогулянки, домашні справи, транспорт, магазин, сон та інші щоденні моменти.</p></div>
-      <div class="fmt"><div class="ico">👀</div><h3>Реальні приклади</h3><p>Ви побачите, як це виглядає не лише в теорії, а у взаємодії з дитиною.</p></div>
-      <div class="fmt"><div class="ico">📝</div><h3>Додаткові матеріали</h3><p>Шпаргалки, планери та списки ідей для самостійної реалізації програми вдома.</p></div>
-      <div class="fmt"><div class="ico">✨</div><h3>Натуралістична мотивація</h3><p>Способи зробити рутини цікавішими для дитини без гаджетів і постійних зовнішніх винагород.</p></div>
-      <div class="fmt accent"><div class="ico">♾️</div><h3>Безстроковий доступ</h3><p>Уроки в Telegram. Можна дивитися у зручному темпі, навіть по 10 хвилин, поки дитина спить.</p></div>
+      <div class="fmt accent"><div class="ico"><img src="img/ic-camera.png" alt=""></div><h3>6 уроків з короткими відео</h3><p>Практичні уроки по 10–20 хвилин: я пояснюю основні техніки й показую, як застосовувати їх у реальних ситуаціях.</p></div>
+      <div class="fmt"><div class="ico"><img src="img/ic-cup.png" alt=""></div><h3>Приклади побутових рутин</h3><p>Їжа, гігієна, одягання, прогулянки, домашні справи, транспорт, магазин, сон та інші щоденні моменти.</p></div>
+      <div class="fmt"><div class="ico"><img src="img/ic-daisy.png" alt=""></div><h3>Реальні приклади</h3><p>Ви побачите, як це виглядає не лише в теорії, а у взаємодії з дитиною.</p></div>
+      <div class="fmt"><div class="ico"><img src="img/ic-envelope.png" alt=""></div><h3>Додаткові матеріали</h3><p>Шпаргалки, планери та списки ідей для самостійної реалізації програми вдома.</p></div>
+      <div class="fmt"><div class="ico"><img src="img/ic-sparkles.png" alt=""></div><h3>Натуралістична мотивація</h3><p>Способи зробити рутини цікавішими для дитини без гаджетів і постійних зовнішніх винагород.</p></div>
+      <div class="fmt accent"><div class="ico"><img src="img/ic-moon.png" alt=""></div><h3>Безстроковий доступ</h3><p>Уроки в Telegram. Можна дивитися у зручному темпі, навіть по 10 хвилин, поки дитина спить.</p></div>
     </div>
   </div>
 </section>
