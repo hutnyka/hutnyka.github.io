@@ -80,8 +80,9 @@ nav.menu a:hover{color:var(--blue-dark)}
 .band{background:linear-gradient(135deg,#a8c0f3 0%,#b6b0f3 100%)}
 .band h2{text-align:center}
 .band .intro{max-width:760px;margin:0 auto 30px;text-align:center;font-size:18px}
-.learn{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-width:1040px;margin:0 auto}
+.learn{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;max-width:1040px;margin:0 auto}
 .learn .item{background:rgba(255,255,255,.75);border-radius:20px;padding:22px 20px;box-shadow:0 8px 24px rgba(40,50,110,.08)}
+@media(max-width:960px){.learn{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.learn{grid-template-columns:1fr}}
 .learn .ico{font-size:30px;line-height:1;margin-bottom:12px}
 
 /* lists */
@@ -133,7 +134,7 @@ nav.menu a:hover{color:var(--blue-dark)}
 .plan .checks{flex:1;font-size:15.5px}
 .plan .actions{display:grid;gap:10px;margin-top:10px}
 .pay-note{text-align:center;color:var(--muted);margin-top:24px;font-size:15.5px}
-@media(max-width:960px){.plans{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}.plan .for{min-height:0}}
+@media(max-width:880px){.plans{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}.plan .for{min-height:0}}
 
 /* discount */
 .discount .box{background:linear-gradient(135deg,#fff4e8,#ffeedd);border-radius:30px;padding:44px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
