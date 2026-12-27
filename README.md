@@ -1,0 +1,1 @@
+Praktykum landing page
